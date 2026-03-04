@@ -1,0 +1,8 @@
+SOFIA SELLOUM - CV
+===================
+
+Ajoute ici ton CV complet.
+
+Conseil:
+- Remplace ce fichier par un vrai PDF nommé "Sofia-Selloum-CV.pdf"
+- Mets ensuite à jour le lien du bouton dans index.html si besoin.
