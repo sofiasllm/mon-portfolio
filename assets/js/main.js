@@ -77,4 +77,14 @@
             if (target) target.scrollIntoView({ behavior: "smooth" });
         });
     });
+
+    /* ── Cursor Glow ── */
+    const cursorGlow = document.querySelector('.cursor-glow');
+    if (cursorGlow) {
+        window.addEventListener('mousemove', (e) => {
+            // Using transform for optimal paint-free performance
+            // center of 600px is 300px
+            cursorGlow.style.transform = `translate(${e.clientX - 300}px, ${e.clientY - 300}px)`;
+        });
+    }
 })();
